@@ -64,7 +64,7 @@ def pollard(n):
     while True:
         y = seed + 1
         c = seed * 7 + 1
-        m = 128
+        m = 256  # larger gcd batches: fewer gcd calls on hard semiprimes
         g = 1
         r = 1
         q = 1
